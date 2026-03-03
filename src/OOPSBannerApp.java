@@ -1,24 +1,58 @@
 /**
- * OOPSBannerApp UC2 – ASCII Banner Display
+ * OOPSBannerApp UC3 – ASCII Banner using String.join()
  *
- * Displays the word "OOPS" using a 7-line
- * ASCII art banner made of '*' characters.
+ * Refactored version of UC2 using String.join()
+ * instead of string concatenation.
  *
  * @author Radish
- * @version 2.0
+ * @version 3.0
  */
 
 public class OOPSBannerApp {
 
     public static void main(String[] args) {
 
-        System.out.println(" *****    *****    *****    ***** ");
-        System.out.println("*     *  *     *  *     *  *      ");
-        System.out.println("*     *  *     *  *     *  *      ");
-        System.out.println("*     *  *     *  *****     ***** ");
-        System.out.println("*     *  *     *  *              *");
-        System.out.println("*     *  *     *  *              *");
-        System.out.println(" *****    *****   *         ***** ");
+        System.out.println(String.join("",
+                " *****    ",
+                " *****    ",
+                " *****    ",
+                " ***** "));
+
+        System.out.println(String.join("",
+                "*     *  ",
+                "*     *  ",
+                "*     *  ",
+                "*      "));
+
+        System.out.println(String.join("",
+                "*     *  ",
+                "*     *  ",
+                "*     *  ",
+                "*      "));
+
+        System.out.println(String.join("",
+                "*     *  ",
+                "*     *  ",
+                " *****   ",
+                " ***** "));
+
+        System.out.println(String.join("",
+                "*     *  ",
+                "*     *  ",
+                "*        ",
+                "     *"));
+
+        System.out.println(String.join("",
+                "*     *  ",
+                "*     *  ",
+                "*        ",
+                "     *"));
+
+        System.out.println(String.join("",
+                " *****    ",
+                " *****   ",
+                "*        ",
+                " ***** "));
 
     }
 }
