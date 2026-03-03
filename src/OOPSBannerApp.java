@@ -1,23 +1,24 @@
 /**
- * OOPSBannerApp UC1 – OOPS Banner Display Application
+ * OOPSBannerApp UC2 – ASCII Banner Display
  *
- * This class demonstrates a simple Java application
- * that prints the literal text "OOPS" to the console.
+ * Displays the word "OOPS" using a 7-line
+ * ASCII art banner made of '*' characters.
  *
  * @author Radish
- * @version 1.0
+ * @version 2.0
  */
 
 public class OOPSBannerApp {
 
-    /**
-     * Main method - Entry point of the application
-     * @param args Command line arguments
-     */
     public static void main(String[] args) {
 
-        // Printing literal text using System class
-        System.out.println("OOPS");
+        System.out.println(" *****    *****    *****    ***** ");
+        System.out.println("*     *  *     *  *     *  *      ");
+        System.out.println("*     *  *     *  *     *  *      ");
+        System.out.println("*     *  *     *  *****     ***** ");
+        System.out.println("*     *  *     *  *              *");
+        System.out.println("*     *  *     *  *              *");
+        System.out.println(" *****    *****   *         ***** ");
 
     }
 }
